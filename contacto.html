@@ -1,13 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Correo: ellen@alura.com</h1>
-        <p>Instructora</p>    
+    <header class="site-header">
+        <div class="container">
+            <h1>Contacto</h1>
+            <nav class="main-nav">
+                <a href="index.html">Inicio</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Correo</h2>
+        <p><a href="mailto:ellen@alura.com">ellen@alura.com</a></p>
+        <p>Instructora</p>
+        <p><a href="index.html" class="btn">Volver al inicio</a></p>
+    </main>
+
+    <footer class="site-footer container">
+        <p>&copy; <span id="year"></span> Sistema de Registro</p>
+    </footer>
+
+    <script src="app.js" defer></script>
 </body>
 </html>
