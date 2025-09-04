@@ -1,0 +1,32 @@
+/* Nuevo archivo: estilos básicos */
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --text:#1a202c;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{max-width:960px;margin:0 auto;padding:1rem}
+
+.site-header{
+  background:var(--card);
+  border-bottom:1px solid #e6eef8;
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1rem}
+.main-nav a{margin-left:0.75rem;color:var(--accent);text-decoration:none;padding:0.25rem 0.5rem;border-radius:4px}
+.main-nav a.active, .main-nav a:hover{background:rgba(43,108,176,0.08)}
+
+.hero{background:var(--card);padding:2rem;border-radius:8px;margin-top:1rem}
+.hero h2{margin-top:0}
+.btn{display:inline-block;margin-top:0.5rem;padding:0.5rem 0.75rem;background:var(--accent);color:white;text-decoration:none;border-radius:6px}
+
+.site-footer{margin-top:2rem;padding:1rem 0;color:#64748b;text-align:center}
